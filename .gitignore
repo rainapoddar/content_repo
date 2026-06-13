@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache and temporary files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+doc/build/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Streamlit config and local files
+.streamlit/
+
+# FAISS and local vector stores if needed (optional, but templates are good, database can be built dynamically)
+# RAG_CHATBOT/faiss_index/
+
+# OS specific files
+.DS_Store
+Thumbs.db

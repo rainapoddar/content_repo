@@ -1,0 +1,82 @@
+=== VIRAL HOOK FORMULAS ===
+
+1. The "Negative Outcome" Hook
+- Formula: "Stop doing [Action] if you want to [Desired Result]."
+- Example: "Stop posting 3 times a day if you want to grow on Instagram."
+- Purpose: Interrupts the user's pattern by telling them they are doing something wrong.
+
+2. The "Secret/Cheat Code" Hook
+- Formula: "This minor cheat code will save you [Number] hours of [Painful Activity]."
+- Example: "This minor cheat code will save you 10 hours of video editing every week."
+- Purpose: Promises high value for low effort.
+
+3. The "Social Proof / Authority" Hook
+- Formula: "I analyzed [Successful Person/Entity] and found [Secret/Insight]."
+- Example: "I analyzed 100 viral TikToks and found the exact 3-second pattern they all use."
+- Purpose: Builds instant trust and curiosity.
+
+4. The "Contrarian / Unpopular Opinion" Hook
+- Formula: "Everyone is telling you to [Common Advice], but that is a huge mistake. Here is why."
+- Example: "Everyone is telling you to build an email list, but that is a huge mistake in 2026. Here is why."
+- Purpose: Sparks debate and stands out from the noise.
+
+5. The "Before/After Transformation" Hook
+- Formula: "How I went from [Bad Situation] to [Amazing Situation] in just [Time Period] (without [Painful Obstacle])."
+- Example: "How I went from 0 to 10k followers in just 30 days without spending a single dollar on ads."
+- Purpose: Highly inspirational and relatable.
+
+
+=== SOCIAL MEDIA PLATFORM STRUCTURES ===
+
+1. TIKTOK & INSTAGRAM REELS (Short Form Video)
+- Length: 15-60 seconds.
+- Structure:
+  - 0-3s: The Hook (Visual + Verbal). Grab attention instantly.
+  - 3-10s: The Agitation. Explain the problem or context.
+  - 10-45s: The Value Delivery. Give 3 quick, actionable tips or steps. Use visual cues / text on screen.
+  - 45-60s: Micro-CTA. Keep it fast. "Follow for daily AI tips."
+
+2. YOUTUBE SHORTS (Short Form Video)
+- Length: 15-60 seconds.
+- Structure:
+  - 0-3s: Loop-friendly Hook. Make the start blend seamlessly with the end.
+  - 3-50s: Storytelling / Fast pacing. Rapid cuts, B-Roll suggestions, and sound effects.
+  - 50-60s: Seamless CTA that loops back to the start.
+
+3. LINKEDIN POSTS (Professional Text + Image/Carousel)
+- Structure:
+  - Line 1-2: Hook. Needs to make them click "...see more". Use short, punchy statements.
+  - Body: Double spacing, bullet points, and clean formatting. Share a personal story, lesson learned, or framework.
+  - Takeaway: A clear 1-sentence summary.
+  - CTA: Ask an open-ended question to boost comment engagement. "What is your take on this?"
+
+4. TWITTER / X THREADS (Micro-Blogging)
+- Structure:
+  - Tweet 1: Hook (The Promise). Explain what the reader will learn and why they should read the thread.
+  - Tweets 2-6: Value delivery. Each tweet should focus on ONE specific sub-topic or tip. Keep it under 240 characters.
+  - Final Tweet: Summary & Call to Action. "If you found this useful, RT the first tweet and follow for more."
+
+5. YOUTUBE LONG-FORM SCRIPTS (Long Video)
+- Structure:
+  - Intro (0-1 min): Hook + Value Proposition. Promise what they will achieve by the end.
+  - Body: Divided into Chapters (e.g., Step 1, Step 2, Step 3). Suggest visual cues (B-roll, graphs, zoom-ins).
+  - Outro: Call to Action to watch another related video (YouTube's End Screen card).
+
+
+=== COPYWRITING FRAMEWORKS ===
+
+1. AIDA (Attention, Interest, Desire, Action)
+- Attention: Hook the reader/viewer immediately.
+- Interest: Introduce interesting facts, stats, or stories.
+- Desire: Show them how their life/business will improve (the benefit).
+- Action: Tell them exactly what to do next (like, subscribe, comment, download).
+
+2. PAS (Problem, Agitate, Solve)
+- Problem: Define the exact pain point the user is experiencing.
+- Agitate: Explain how bad the problem gets if it's not fixed. Make them feel the pain.
+- Solve: Present your tool, script, or tip as the ultimate solution.
+
+3. BAB (Before-After-Bridge)
+- Before: Describe their current state of frustration.
+- After: Describe the ideal future state where the problem is solved.
+- Bridge: Explain the path/solution that gets them from Before to After.
